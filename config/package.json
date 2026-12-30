@@ -1,0 +1,15 @@
+{
+	"name": "@linguistica/config",
+	"private": true,
+	"version": "1.0.0",
+	"type": "module",
+	"exports": {
+		".": "./common.js",
+		"./frontend": "./frontend.js",
+		"./backend": "./backend.js"
+	},
+	"dependencies": {
+		"@aws-sdk/client-secrets-manager": "^3.1191.0",
+		"deepmerge": "^4.3.1"
+	}
+}
